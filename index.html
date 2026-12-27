@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#F6F3EC"><title>دانة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27%23f7f1e6%27/%3E%3C/svg%3E">  <script type="module" crossorigin src="./assets/index-ZaHns8wa.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-TF7aseNP.css">
+</head><body data-s="boot">
+<canvas id="c"></canvas>
+<div id="veil"></div>
+<div id="hud">
+  <div class="air"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle id="airbar" cx="60" cy="60" r="52" pathLength="100"/></svg><div><b id="airn">60</b><span>ثانية نَفَس</span></div></div>
+  <div class="info"><div><svg class="i"><use href="#i-depth"/></svg><b id="depth">0</b><span>متر</span></div><div><svg class="i"><use href="#i-basket"/></svg><b id="bag">0/8</b><span>في الديين</span></div><div><svg class="i"><use href="#i-coin"/></svg><b id="money">0</b><span>روبية</span></div></div>
+  <div id="mid"><div id="rope"><svg class="i" id="ropearrow"><use href="#i-arrow"/></svg><span id="ropet"></span></div><div id="mission"><svg class="i"><use href="#i-flag"/></svg><span id="missiont"></span></div></div>
+  <div id="mark"><svg class="i"><use href="#i-flag"/></svg><b id="markt"></b></div>
+  <div id="ring"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="25"/><circle id="ringbar" cx="30" cy="30" r="25" pathLength="100"/></svg></div>
+  <div id="slots" aria-hidden="true"></div>
+  <div id="clock"><b id="clockn"></b><i><u id="clockb"></u></i></div>
+  <div id="danger"></div><div id="pop"></div>
+  <div id="toast"></div><div id="hint"></div>
+</div>
+<div id="touch"><div id="stick"><i></i></div><button id="b-run" aria-label="أسرع"><svg class="i"><use href="#i-run"/></svg></button><button id="b-up" aria-label="اصعد"><svg class="i"><use href="#i-up"/></svg></button><button id="b-dn" aria-label="انزل"><svg class="i"><use href="#i-down"/></svg></button></div>
+<div id="card"></div>
+<button id="haul"><svg class="i"><use href="#i-rope"/></svg><span id="hault">اسحبني</span></button>
+<button id="mapb" aria-label="الخريطة"><svg class="i"><use href="#i-map"/></svg></button>
+<section id="map"><div><canvas id="mapc" width="900" height="900"></canvas><p id="mapf"></p><button class="go" id="mapx">ارجع للبحر</button></div></section>
+<button id="gearb" aria-label="الإعدادات"><svg class="i"><use href="#i-gear"/></svg></button><div id="fps" hidden></div><div id="lowair"></div>
+<section id="set"><div class="sheet"><h2>الإعدادات</h2><div id="setin"></div><footer><button class="mini" id="sethome" data-a="home">ارجع للسنبوك</button><button class="mini" data-a="def">رجّع الأصلي</button><button class="go" data-a="close">تم</button></footer></div></section>
+<div id="edit"><p>اسحب كل زر للمكان اللي يريحك</p><div><button class="mini" id="editre">رجّع الأصلي</button><button class="go" id="editok">تم</button></div></div>
+<div id="note" role="status"></div>
+<div id="turn"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M20.5 9a8 8 0 0 1-2 7M3.5 15a8 8 0 0 1 2-7"/></svg><b>لفّ جوالك بالعرض</b></div>
+<section id="title"><h1>دانة</h1><p>نَفَس واحد، وبحر كامل تحتك.</p><button class="go" id="play">ابدأ الغوص</button><div class="tb"><button id="fresh" hidden>ابدأ من جديد</button><button id="gearb2">الإعدادات</button></div><div class="keys"></div></section>
+<section id="boat"></section>
+<div class="rights">© almahyubi</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-depth" viewBox="0 0 24 24"><path d="M12 3v13M7.5 11.5 12 16l4.5-4.5M4 20.5c1.3 0 1.3-1 2.7-1s1.3 1 2.7 1 1.3-1 2.6-1 1.3 1 2.7 1 1.3-1 2.6-1 1.4 1 2.7 1"/></symbol>
+<symbol id="i-basket" viewBox="0 0 24 24"><path d="M4 10h16l-2 9.5H6zM8 10c0-7 8-7 8 0M9.5 13.5v3M14.5 13.5v3"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M9.5 10h5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M6 14l6-6 6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M6 10l6 6 6-6"/></symbol>
+<symbol id="i-rope" viewBox="0 0 24 24"><path d="M12 21V9M8 12l4-4 4 4M5 4h14"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 10l4.5 4.5M20.5 10 16 14.5"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5L3.5 20zM9 4v13.5M15 6.5V20"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.05 5.9L12 16.9 6.75 19.7l1.05-5.9L3.5 9.7l5.9-.8z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V4M6 4.5c4-2 7 2 12 0v9c-5 2-8-2-12 0"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M10.2 3.5h3.6l.5 2.4 1.9 1.1 2.3-.8 1.8 3.1-1.8 1.6v2.2l1.8 1.6-1.8 3.1-2.3-.8-1.9 1.1-.5 2.4h-3.6l-.5-2.4-1.9-1.1-2.3.8-1.8-3.1 1.8-1.6v-2.2L3.7 9.3l1.8-3.1 2.3.8 1.9-1.1z"/></symbol>
+<symbol id="i-gem" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 10.5a4.5 4.5 0 0 1 4-3"/></symbol><symbol id="i-pad" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4.5"/><circle cx="8" cy="12" r="1.2"/><path d="M17.5 7v3.5M17.5 13.5V17M15.7 8.8 17.5 7l1.8 1.8M15.7 15.2l1.8 1.8 1.8-1.8"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M4 10.5h16M9 15.5l2 2 4-4"/></symbol><symbol id="i-run" viewBox="0 0 24 24"><path d="M5 6l6 6-6 6M13 6l6 6-6 6"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4zM8.5 10.5V7a3.5 3.5 0 0 1 7 0v3.5"/></symbol><symbol id="i-keep" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.2 4 4 0 0 1-.5 7.8zM12 11v5M9.8 13.8 12 16l2.2-2.2"/></symbol>
+<symbol id="i-lung" viewBox="0 0 24 24"><path d="M12 4v8M12 12l-3 2M12 12l3 2M9 8c-3 0-5 5-5 9 0 3 5 2.5 5 0zM15 8c3 0 5 5 5 9 0 3-5 2.5-5 0z"/></symbol>
+<symbol id="i-swim" viewBox="0 0 24 24"><circle cx="17.5" cy="8.5" r="2"/><path d="M4 14l5-5 6 5M3 18.5c1.5 0 1.5-1 3-1s1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1"/></symbol>
+<symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M4.5 14c.5 4 3.5 7 7.5 7s7-3 7.5-7"/></symbol>
+</defs></svg>
+<div id="splash"><div class="mark"><svg class="draw" xmlns="http://www.w3.org/2000/svg" viewBox="-34 -4 534 176" role="img" aria-label="almahyubi">
+  <g fill="none" stroke="#0B3D2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle pathLength="1" style="--i:0" cx="20" cy="80" r="20"/>
+    <path pathLength="1" style="--i:1" d="M40 60V100"/>
+    <path pathLength="1" style="--i:2" d="M60 30V100"/>
+    <path pathLength="1" style="--i:3" d="M80 60V100M80 76a16 16 0 0 1 32 0V100M112 76a16 16 0 0 1 32 0V100"/>
+    <circle pathLength="1" style="--i:4" cx="184" cy="80" r="20"/>
+    <path pathLength="1" style="--i:5" d="M204 60V100"/>
+    <path pathLength="1" style="--i:6" d="M224 30V100M224 80a20 20 0 0 1 40 0V100"/>
+    <path pathLength="1" style="--i:7" d="M284 60V80a20 20 0 0 0 40 0M324 60V118a20 20 0 0 1-20 20h-12"/>
+    <path pathLength="1" style="--i:8" d="M344 60V80a20 20 0 0 0 40 0M384 60V100"/>
+    <path pathLength="1" style="--i:9" d="M404 30V100"/>
+    <circle pathLength="1" style="--i:10" cx="424" cy="80" r="20"/>
+    <path pathLength="1" style="--i:11" d="M464 60V100"/>
+  </g>
+  <circle class="dot" cx="464" cy="40" r="6" fill="#D9A441"/>
+</svg></div></div></body></html>
